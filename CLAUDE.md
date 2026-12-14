@@ -49,8 +49,8 @@ Portuguese; commit messages are English Conventional Commits.
 ## Checks and releases
 
 - `uv run pytest` enforces `--cov-fail-under=90` via `addopts` in `pyproject.toml`; tests run
-  offline on tiny fixtures. `uv run ruff check .` is the lint. No CI runs tests (the only
-  workflow is auto-assign), so run both before committing.
+  offline on tiny fixtures. `uv run ruff check .` is the lint. No CI runs tests or lint (the
+  workflows only auto-assign and lint commit messages), so run both before committing.
 - A release bumps the version in three places together: `pyproject.toml`,
   `DEMAND_MAP_VERSION` default in `src/demand_data/config.py`, and `.env.example`. A change to
   the published demand's meaning is a new major (map version).
